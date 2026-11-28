@@ -10,7 +10,7 @@ It shall NOT be edited by hand.
 
 Broadband speed, latency, availability and server network traffic monitoring
 
-**In progress:** this is Gibson's Broadband Monitor. Catalogue review and full YunoHost lifecycle validation are pending. See [administrator notes](doc/ADMIN.md) for validation limits. Prepared with AI assistance following example_ynh.
+Runtime tested on YunoHost 12.1.43 (amd64 / Debian 12). Catalogue review and official CI remain pending. See [administrator notes](doc/ADMIN.md) and the [validation report](doc/VALIDATION.md) for coverage. Prepared with AI assistance following example_ynh.
 
 [![Version: 0.4.1~ynh1](https://img.shields.io/badge/Version-0.4.1~ynh1-rgb(18,138,11)?style=for-the-badge)](https://ci-apps.yunohost.org/ci/apps/gibsons_broadband_monitor/)
 

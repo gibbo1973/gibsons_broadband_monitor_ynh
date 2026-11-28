@@ -1,0 +1,3 @@
+Use a dedicated domain at its root URL. YunoHost SSO protects the dashboard by default. Speed tests consume data. Host counters include LAN traffic. The database is backed up with SQLite online backup and restored from that snapshot. Platform lifecycle validation is pending.
+
+This package is in progress and was prepared with AI assistance using example_ynh and verified official helpers. Local validation does not include installation, SSO, scheduled tests, restart, upgrade, backup/restore or domain changes on a YunoHost host. Package maintenance repository: https://github.com/gibbo1973/gibsons_broadband_monitor_ynh
